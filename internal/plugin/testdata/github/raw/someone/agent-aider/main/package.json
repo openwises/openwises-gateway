@@ -1,0 +1,11 @@
+{
+  "name": "@openwises-gateway/agent-aider",
+  "version": "0.1.0",
+  "description": "Aider (aider.chat) as a openwises-gateway agent: pick one of openwises-gateway's models for it on the Agents page",
+  "type": "module",
+  "files": ["aider.agent.js", "README.md"],
+  "keywords": ["openwises-gateway", "openwises-gateway-agent", "aider", "llm-gateway"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/openwises-gateway-community/plugins.git", "directory": "packages/aider" },
+  "openwises-gateway": { "agent": "./aider.agent.js" }
+}

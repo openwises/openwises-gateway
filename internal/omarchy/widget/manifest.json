@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "openwises.gateway",
+  "name": "openwises-gateway",
+  "version": "1.0.0",
+  "author": "openwises-gateway",
+  "license": "MIT",
+  "description": "openwises-gateway's icon in the bar: a click drops down its panel, a right click opens its window.",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "Widget.qml"
+  },
+  "barWidget": {
+    "displayName": "openwises-gateway",
+    "description": "Pick every agent's model from the bar: a click drops down openwises-gateway's panel, a right click opens its window.",
+    "category": "AI",
+    "aliases": ["openwises-gateway"],
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
